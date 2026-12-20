@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fr.beltaria",
+    "module": "content-api",
+    "version": "17.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "content-api-17.2.0.jar",
+          "url": "content-api-17.2.0.jar",
+          "size": 13280,
+          "sha512": "9122a0bf817c065939efe47abb15aff95d651cef448318b729f74995bdb8a45d9adea5124a3575c908c7da3c415876064d36055b97b11bdb6e5a71bbbd7a613f",
+          "sha256": "90de7ac27f6f729ccbe92a0ad22f61808069fab4fbc97dff37e0f4d517b2ba4d",
+          "sha1": "29cf746d2fdf293c9347cb1ea5bd16b76f810d3b",
+          "md5": "fba1c6c89ac606b3c9404eaf7b787a7b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "content-api-17.2.0.jar",
+          "url": "content-api-17.2.0.jar",
+          "size": 13280,
+          "sha512": "9122a0bf817c065939efe47abb15aff95d651cef448318b729f74995bdb8a45d9adea5124a3575c908c7da3c415876064d36055b97b11bdb6e5a71bbbd7a613f",
+          "sha256": "90de7ac27f6f729ccbe92a0ad22f61808069fab4fbc97dff37e0f4d517b2ba4d",
+          "sha1": "29cf746d2fdf293c9347cb1ea5bd16b76f810d3b",
+          "md5": "fba1c6c89ac606b3c9404eaf7b787a7b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "content-api-17.2.0-sources.jar",
+          "url": "content-api-17.2.0-sources.jar",
+          "size": 12759,
+          "sha512": "5c0a04c93e38461e8fb3b5355b5970717fb37138bb765bceab08ac16c9d3b1dfeb5f7ae706c2685e21b9233e351eadeb022a625e065ae2d02c83b89e03dbdb12",
+          "sha256": "80916e3edf392b30ae4ee6dced0c8a0d44e9549d67be3a37973b8cf93c652bb0",
+          "sha1": "c1b3cfc31710b80c0af27f2cb278188bdd94f3bd",
+          "md5": "37b6a82cada03529040073f775c7bcc5"
+        }
+      ]
+    }
+  ]
+}
